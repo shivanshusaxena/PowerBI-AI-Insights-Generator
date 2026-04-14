@@ -1,0 +1,21 @@
+order_id,product,category,region,sales_amount,quantity,order_date
+1001,Laptop,Electronics,North,75000,1,2024-01-05
+1002,Mouse,Electronics,South,1500,3,2024-01-07
+1003,Desk Chair,Furniture,East,12000,2,2024-01-10
+1004,Notebook,Stationery,West,200,10,2024-01-12
+1005,Laptop,Electronics,East,75000,1,2024-01-15
+1006,Monitor,Electronics,North,18000,2,2024-01-18
+1007,Desk Chair,Furniture,South,12000,1,2024-01-20
+1008,Pen Set,Stationery,West,500,5,2024-01-22
+1009,Keyboard,Electronics,North,3500,2,2024-01-25
+1010,Laptop,Electronics,West,75000,1,2024-02-01
+1011,Bookshelf,Furniture,East,8500,1,2024-02-03
+1012,Monitor,Electronics,South,18000,1,2024-02-06
+1013,Notebook,Stationery,North,200,20,2024-02-08
+1014,Mouse,Electronics,East,1500,4,2024-02-10
+1015,Desk Chair,Furniture,West,12000,3,2024-02-14
+1016,Keyboard,Electronics,South,3500,1,2024-02-17
+1017,Pen Set,Stationery,East,500,8,2024-02-19
+1018,Laptop,Electronics,South,75000,1,2024-02-22
+1019,Bookshelf,Furniture,North,8500,2,2024-02-25
+1020,Monitor,Electronics,West,18000,1,2024-02-28
